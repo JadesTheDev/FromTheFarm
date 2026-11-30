@@ -81,3 +81,7 @@ The existing Listings and Shopping Cart now support database-backed product load
 [Week 3 setup](WEEK3-SETUP.md) · [Validation results](VALIDATION-WEEK3.md)
 
 The GitHub Pages site provides a labelled interactive browser preview. Run `php/index.php` through XAMPP for the actual database version. GitHub Pages cannot run PHP/MySQL.
+
+## SDC310L 4.3 Applying MVC
+
+The existing PHP database backend is now organized into model, view and controller classes while preserving the React interface and API contract. See [the MVC architecture and setup](WEEK4-MVC.md) and [Week 4 validation](VALIDATION-WEEK4.md). No database structural changes were needed; the original SQL export remains valid. GitHub Pages remains a labelled browser preview; PHP/MySQL operations run on a PHP host such as XAMPP.

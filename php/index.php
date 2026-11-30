@@ -1,9 +1,5 @@
 <?php
-// Serve the compiled ORIGINAL React application through XAMPP.
-// Build assets are copied alongside this entry point.
-$entry = __DIR__ . '/app.html';
-if (!is_file($entry)) {
-    http_response_code(503);
-    exit('Application build missing. See WEEK2-SETUP.md.');
-}
-readfile($entry);
+declare(strict_types=1);
+// MVC page entry point serving the original React interface.
+require __DIR__ . '/app/bootstrap.php';
+(new FromTheFarm\Controllers\PageController())->home();
