@@ -10,7 +10,15 @@ From the Farm is a community-focused React application designed to help users di
 
 ## Live Application
 
-[View From the Farm — current interface preview](https://jadesthedev.github.io/FromTheFarm/)\n\nThe GitHub Pages preview includes the original interface and the Week 2 shopping cart page framework. PHP and MySQL run locally through XAMPP; GitHub Pages hosts the interface only.\n\n[Earlier Railway deployment](https://fromthefarm-production.up.railway.app)
+[View From the Farm — interactive preview](https://jadesthedev.github.io/FromTheFarm/)
+
+GitHub Pages hosts the preserved React interface with a labelled browser-storage shopping cart preview. The PHP/PDO MySQL application runs on a PHP server such as XAMPP; Pages cannot execute PHP.
+
+## Final submission — SDC310L 5.3
+
+The PHP backend uses models, controllers and response views while preserving the existing interface. Database-backed catalog and cart CRUD, validation, session isolation, totals and simulated checkout are implemented. See [final testing results and verification limits](FINAL-TESTING.md), [MVC architecture](WEEK4-MVC.md) and [PHP/MySQL setup](WEEK3-SETUP.md). The unchanged [SQL export](FromTheFarm.sql) contains the five seeded products and cart tables.
+
+Final testing completed December 7, 2026 in an isolated PHP/MariaDB environment. Verification on the student's own XAMPP installation remains pending. Separate Word documents provide the final Project Plan, Testing Document and Retrospective.
 
 ## Features
 

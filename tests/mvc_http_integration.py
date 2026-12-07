@@ -2,6 +2,7 @@
 import http.cookiejar
 import json
 import os
+from pathlib import Path
 import urllib.error
 import urllib.request
 
@@ -21,7 +22,7 @@ def request(path, method='GET', payload=None, content_type='application/json'):
 status, headers, body = request('/index.php')
 assert status == 200 and b'id="root"' in body
 assert 'text/html' in headers['Content-Type']
-assert b'main.37891327.js' in body, 'original compiled view changed'
+assert body == (Path(__file__).resolve().parents[1] / 'php/app.html').read_bytes(), 'entry point must serve the packaged application view'
 status, headers, body = request('/api.php', method='PUT')
 assert status == 405 and headers['Allow'] == 'GET, POST'
 assert request('/api.php', method='POST', payload=b'{}', content_type='text/plain')[0] == 415

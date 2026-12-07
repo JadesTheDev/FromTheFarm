@@ -3,7 +3,7 @@ import './ShoppingCart.css';
 export default function ShoppingCart({onContinueShopping}) {
   const {products,quantities,totals,loading,busy,change,error} = useShop();
   const items=products.filter(p=>quantities[p.id]>0);
-  return <section className="content-section">
+  return <section className="content-section shopping-cart">
     <div className="section-heading-row"><div><p className="page-eyebrow">Your local picks</p><h2>Shopping Cart</h2></div><button type="button" onClick={onContinueShopping}>Continue Shopping</button></div>
     {loading ? <p>Loading your cart…</p> : !items.length ? <p>{error ? 'Your cart could not be loaded.' : 'Your cart is empty.'}</p> : <>
       <div className="cart-table-wrap"><table className="cart-table"><caption>Your selected products</caption><thead><tr><th>Product ID</th><th>Product</th><th>Quantity</th><th>Unit cost</th><th>Product total</th><th>Actions</th></tr></thead><tbody>

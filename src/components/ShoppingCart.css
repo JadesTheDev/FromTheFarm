@@ -14,3 +14,27 @@
 .product-detail-button { border: none !important; border-radius: 0 !important; background: transparent !important; color: inherit !important; padding: 0 !important; font: inherit; text-align: left; width: 100%; }
 .product-detail-button .product-tile-image { width: 100%; }
 button:disabled { opacity: .55; cursor: not-allowed; }
+
+/* Final submission: cart actions use the existing farm palette. */
+.cart-controls button,
+.cart-buttons button,
+.shopping-cart > button,
+.shopping-cart .section-heading-row > button {
+  background: var(--accent, #66865a);
+  color: #fff;
+  border: 1px solid var(--border, #495040);
+  border-radius: 8px;
+  padding: .55rem .8rem;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.cart-controls button:hover:not(:disabled),
+.shopping-cart button:hover:not(:disabled) { filter: brightness(1.15); }
+.cart-controls button:focus-visible,
+.shopping-cart button:focus-visible { outline: 3px solid #e2c77e; outline-offset: 3px; }
+.cart-buttons button { min-height: 40px; min-width: 40px; }
+@media (max-width: 600px) {
+  .cart-table th, .cart-table td { padding: 8px; }
+  .cart-totals { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 12px; }
+}

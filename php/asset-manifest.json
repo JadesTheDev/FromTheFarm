@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "./static/css/main.950ce7c8.css",
-    "main.js": "./static/js/main.37891327.js",
+    "main.css": "./static/css/main.fc7dd200.css",
+    "main.js": "./static/js/main.0b1c11fe.js",
     "static/media/farm-expands.jpg": "./static/media/farm-expands.b6d4364819df9fe4db39.jpg",
     "static/media/community-farm.jpg": "./static/media/community-farm.aa934fcf2ec9b78e18ed.jpg",
     "static/media/farmers-market.jpg": "./static/media/farmers-market.516eb0d0fc98fc91fd47.jpg",
@@ -20,7 +20,7 @@
     "index.html": "./index.html"
   },
   "entrypoints": [
-    "static/css/main.950ce7c8.css",
-    "static/js/main.37891327.js"
+    "static/css/main.fc7dd200.css",
+    "static/js/main.0b1c11fe.js"
   ]
 }
